@@ -7,6 +7,18 @@
     <title>Startup Shark Bot — ITStep Academy Astana</title>
 </head>
 <body>
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a class="logo" href="#">Startup Shark Bot</a>
+            <nav class="nav-links" aria-label="Навигация по странице">
+                <a href="#features">Возможности</a>
+                <a href="#interface">Интерфейс</a>
+                <a href="#dialogue">Пример диалога</a>
+                <a href="#commands">Команды</a>
+            </nav>
+        </div>
+    </header>
+
     <header class="hero">
         <div class="container">
             <p class="badge">ITStep Academy Astana • Python &amp; AI</p>
@@ -18,7 +30,7 @@
     </header>
 
     <main class="container">
-        <section class="section">
+        <section class="section" id="features">
             <h2>Что умеет наш бот</h2>
             <div class="cards">
                 <div class="card">
@@ -33,12 +45,34 @@
 
                 <div class="card">
                     <h3>Три режима ИИ</h3>
-                    <p>Выбирайте сами: жёсткая проверка от «Акулы бизнеса», дружелюбная поддержка от «Ментора» или саркастичный бот с юмором.</p>
+                    <p>Выбирайте сами: жёсткая проверка от «Акулы бизнеса», дружелюбная поддержка от «Ментора» или безразличный/саркастичный режим с юмором.</p>
                 </div>
             </div>
         </section>
 
-        <section class="section">
+        <section class="section" id="interface">
+            <h2>Интерфейс в Telegram</h2>
+            <div class="promo-banner">
+                <img src="screens.png" alt="Интерфейс Startup Shark Bot в Telegram" class="promo-image">
+            </div>
+        </section>
+
+        <section class="section" id="dialogue">
+            <h2>Пример диалога</h2>
+            <div class="chat-box">
+                <div class="chat-message chat-user">
+                    <div class="chat-author">Студент</div>
+                    <div class="chat-text">Идея: приложение, которое по фото холодильника собирает рецепт ужина из остатков еды за 5 минут.</div>
+                </div>
+
+                <div class="chat-message chat-bot">
+                    <div class="chat-author">Startup Shark Bot • Акула бизнеса</div>
+                    <div class="chat-text">Оценка: 74/100. Проблема понятная — меньше выкинутой еды, но на одном фото легко ошибиться с соусами и специями. Покажи удержание на 7-й день и монетизацию для семей или сервисов доставки.</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="commands">
             <h2>Главные команды бота</h2>
             <ul class="commands-list">
                 <li><strong>/start</strong> — приветствие и запуск меню с кнопками</li>
