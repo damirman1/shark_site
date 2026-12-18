@@ -13,7 +13,7 @@
             <nav class="nav-links" aria-label="Навигация по странице">
                 <a href="#features">Возможности</a>
                 <a href="#interface">Интерфейс</a>
-                <a href="#dialogue">Пример диалога</a>
+                <a href="#demo">Как бот отвечает</a>
                 <a href="#commands">Команды</a>
             </nav>
         </div>
@@ -57,8 +57,26 @@
             </div>
         </section>
 
-        <section class="section" id="dialogue">
-            <h2>Пример диалога</h2>
+        <section class="section" id="demo">
+            <h2>Как бот отвечает на идею</h2>
+
+            <div class="cards">
+                <div class="card">
+                    <h3>Честный балл</h3>
+                    <p>Оценивает идею от 1 до 100 с учётом пользы для пользователя и реалистичности запуска.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Разбор слабых мест</h3>
+                    <p>Подсвечивает риски, конкурентов и вопросы монетизации ещё до разработки.</p>
+                </div>
+
+                <div class="card">
+                    <h3>План улучшений</h3>
+                    <p>Предлагает конкретные шаги, чтобы усилить гипотезу и поднять балл.</p>
+                </div>
+            </div>
+
             <div class="chat-box">
                 <div class="chat-message chat-user">
                     <div class="chat-author">Студент</div>
@@ -70,11 +88,20 @@
                     <div class="chat-text">Оценка: 74/100. Проблема понятная — меньше выкинутой еды, но на одном фото легко ошибиться с соусами и специями. Покажи удержание на 7-й день и монетизацию для семей или сервисов доставки.</div>
                 </div>
             </div>
-        </section>
 
-        <section class="section" id="commands">
-            <h2>Главные команды бота</h2>
-            <ul class="commands-list">
+            <div class="chat-box">
+                <div class="chat-message chat-user">
+                    <div class="chat-author">Студент</div>
+                    <div class="chat-text">Идея: ИИ-трекер привычек в формате тамагочи, где виртуальный питомец растет или грустит в зависимости от того, закрыл ли пользователь задачи дня и вовремя ли лег спать.</div>
+                </div>
+
+                <div class="chat-message chat-bot">
+                    <div class="chat-author">Startup Shark Bot • Акула бизнеса</div>
+                    <div class="chat-text">Оценка: 68/100. Геймификация рутины — рабочая механика, но таких трекеров на рынке сотни, а новизна быстро выветривается. Покажи, чем твой питомец цепляет сильнее конкурентов вроде Finch и как ты будешь монетизировать аудиторию без агрессивной рекламы.</div>
+                </div>
+            </div>
+
+            <ul class="commands-list" id="commands">
                 <li><strong>/start</strong> — приветствие и запуск меню с кнопками</li>
                 <li><strong>/top</strong> — топ лучших стартапов</li>
                 <li><strong>/stats</strong> — средний балл и статистика</li>
